@@ -1,0 +1,13 @@
+debug/broadcaster.o
+debug/clienthandler.o
+debug/dabasemanager.o
+debug/dataprocessor.o
+debug/main.o
+debug/mainwindowserver.o
+debug/server.o
+debug/moc_broadcaster.o
+debug/moc_clienthandler.o
+debug/moc_dabasemanager.o
+debug/moc_dataprocessor.o
+debug/moc_mainwindowserver.o
+debug/moc_server.o

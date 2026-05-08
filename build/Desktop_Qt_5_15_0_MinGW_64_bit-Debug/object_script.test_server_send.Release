@@ -1,0 +1,13 @@
+release/broadcaster.o
+release/clienthandler.o
+release/dabasemanager.o
+release/dataprocessor.o
+release/main.o
+release/mainwindowserver.o
+release/server.o
+release/moc_broadcaster.o
+release/moc_clienthandler.o
+release/moc_dabasemanager.o
+release/moc_dataprocessor.o
+release/moc_mainwindowserver.o
+release/moc_server.o
